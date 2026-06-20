@@ -9,3 +9,7 @@ More: http://www.meetup.com/Monadic-Warsaw/events/228675674/
 ## Preview 🎉
 
 http://piecioshka.github.io/slides-monads-in-javascript
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
