@@ -1,4 +1,5 @@
 {
     "private": true,
-    "name": "slides-monads-in-javascript"
+    "name": "slides-monads-in-javascript",
+    "license": "MIT"
 }
